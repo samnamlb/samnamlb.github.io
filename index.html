@@ -14,7 +14,7 @@
     <header class="masthead">
       <div class="masthead-left">
         <a class="brand-code" href="#top">AA // 2026.SYS</a>
-        <span class="status-indicator"><span class="dot"></span> OPEN FOR ROLES</span>
+        <span class="status-indicator"><span class="dot"></span> OPEN FOR 2027 ROLES</span>
       </div>
       <nav class="masthead-nav" aria-label="Main navigation">
         <a href="#projects">WORK</a>
@@ -24,7 +24,8 @@
         <a href="#contact">CONTACT</a>
       </nav>
       <div class="masthead-actions">
-        <a class="stamp-btn" href="Resume_AleemAzimov_2026_Revised.pdf" download>RESUME.PDF ↓</a>
+        <a class="stamp-btn" href="Aleem_Azimov_SWE_Resume.pdf" download>SWE PDF ↓</a>
+        <a class="stamp-btn" href="Aleem_Azimov_ML_Resume.pdf" download>ML PDF ↓</a>
       </div>
     </header>
 
@@ -47,7 +48,7 @@
             <p class="hero-descriptor">SOFTWARE ENGINEERING · MACHINE LEARNING · REAL-TIME SYSTEMS</p>
             <p class="hero-summary">
               Computer Science at <strong>UNC Chapel Hill</strong>. Building high-performance developer tools,
-              audio/speech AI pipelines, and accessible intelligent software.
+              audio/speech AI pipelines, and accessible intelligent software. Incoming geospatial AI researcher through the U.S. Department of State Diplomacy Lab (Spring 2027).
             </p>
           </div>
 
@@ -72,16 +73,75 @@
       <section id="projects" class="section-block">
         <div class="section-strip">
           <div class="strip-title">SELECTED WORK // PRODUCTION & RESEARCH</div>
-          <div class="strip-meta">REPOSITORIES & LIVE DEPLOYMENTS</div>
+          <div class="strip-meta">RESEARCH · REPOSITORIES · LIVE DEPLOYMENTS</div>
         </div>
 
         <div class="projects-container">
 
-          <!-- PROJECT 01 -->
+          <!-- UPCOMING RESEARCH -->
           <article class="project-entry featured">
             <div class="entry-sidebar">
               <span class="entry-num">01</span>
-              <span class="entry-tag-highlight">FEATURED</span>
+              <span class="entry-tag-highlight">UPCOMING</span>
+            </div>
+            <div class="entry-main">
+              <div class="entry-header">
+                <h2 class="project-name">LIBERIA GEOAI</h2>
+                <div class="project-classification">UNC CHAPEL HILL · U.S. DEPARTMENT OF STATE DIPLOMACY LAB</div>
+              </div>
+              <p class="project-description">Selected for Spring 2027 mentored undergraduate research using publicly available satellite imagery and computer vision to identify signs of potentially unpermitted mining in Liberia. Planned work includes temporal change detection and interactive geospatial mapping in collaboration with UNC mentors and international stakeholders.</p>
+              <div class="tech-tags">
+                <span class="ttag">Computer Vision</span><span class="ttag">Remote Sensing</span><span class="ttag">Geospatial Analysis</span>
+              </div>
+            </div>
+            <div class="entry-actions"><span class="entry-tag">SPRING 2027 · EXPECTED</span></div>
+          </article>
+
+          <!-- LLM EVALUATION -->
+          <article class="project-entry">
+            <div class="entry-sidebar"><span class="entry-num">02</span><span class="entry-tag">RESEARCH</span></div>
+            <div class="entry-main">
+              <div class="entry-header"><h2 class="project-name">LLM AS A JUDGE</h2><div class="project-classification">COMP 664 · MODEL EVALUATION · FALL 2026</div></div>
+              <p class="project-description">Co-developed an evaluation pipeline for two LoRA-fine-tuned Qwen3.5-2B judges across 3,084 pairwise predictions. Evaluated positional bias and accuracy; swap consistency improved from 79% to 92% on LLMBar Natural and 69.3% to 81.2% on Adversarial.</p>
+              <div class="tech-tags"><span class="ttag">Python</span><span class="ttag">PyTorch</span><span class="ttag">LoRA</span><span class="ttag">LLM Evaluation</span></div>
+            </div>
+            <div class="entry-actions"><span class="entry-tag">TEAM PROJECT</span></div>
+          </article>
+
+          <!-- PROJECT 02 -->
+          <article class="project-entry">
+            <div class="entry-sidebar">
+              <span class="entry-num">03</span>
+              <span class="entry-tag-highlight">WINNER</span>
+            </div>
+            <div class="entry-main">
+              <div class="entry-header">
+                <h2 class="project-name">LOCKIN</h2>
+                <div class="project-classification">AI LECTURE ASSISTANT · HACKNC 2026 COMMUNITY TRACK WINNER</div>
+              </div>
+              <p class="project-description">
+                Real-time lecture transcription and contextual breakdown assistant. Architected the low-latency speech-to-text pipeline via ElevenLabs, browser Web Audio capture with live visual volume monitoring, and Gemini AI synthesis.
+              </p>
+              <div class="tech-tags">
+                <span class="ttag">Gemini API</span>
+                <span class="ttag">ElevenLabs STT</span>
+                <span class="ttag">Web Audio API</span>
+                <span class="ttag">JavaScript</span>
+                <span class="ttag">Python</span>
+              </div>
+            </div>
+            <div class="entry-actions">
+              <a href="https://github.com/wuliyq/LockIn" target="_blank" rel="noopener noreferrer" class="action-btn primary">
+                VIEW REPO ↗
+              </a>
+            </div>
+          </article>
+
+          <!-- PROJECT 01 -->
+          <article class="project-entry">
+            <div class="entry-sidebar">
+              <span class="entry-num">04</span>
+              <span class="entry-tag">SOFTWARE</span>
             </div>
             <div class="entry-main">
               <div class="entry-header">
@@ -108,39 +168,10 @@
             </div>
           </article>
 
-          <!-- PROJECT 02 -->
-          <article class="project-entry">
-            <div class="entry-sidebar">
-              <span class="entry-num">02</span>
-              <span class="entry-tag">HACKNC</span>
-            </div>
-            <div class="entry-main">
-              <div class="entry-header">
-                <h2 class="project-name">LOCKIN</h2>
-                <div class="project-classification">AI LECTURE ASSISTANT · REAL-TIME SPEECH</div>
-              </div>
-              <p class="project-description">
-                Real-time lecture transcription and contextual breakdown assistant. Architected the low-latency speech-to-text pipeline via ElevenLabs, browser Web Audio capture with live visual volume monitoring, and Gemini AI synthesis.
-              </p>
-              <div class="tech-tags">
-                <span class="ttag">Gemini API</span>
-                <span class="ttag">ElevenLabs STT</span>
-                <span class="ttag">Web Audio API</span>
-                <span class="ttag">JavaScript</span>
-                <span class="ttag">Python</span>
-              </div>
-            </div>
-            <div class="entry-actions">
-              <a href="https://github.com/wuliyq/LockIn" target="_blank" rel="noopener noreferrer" class="action-btn primary">
-                VIEW REPO ↗
-              </a>
-            </div>
-          </article>
-
           <!-- PROJECT 03 -->
           <article class="project-entry">
             <div class="entry-sidebar">
-              <span class="entry-num">03</span>
+              <span class="entry-num">05</span>
               <span class="entry-tag">RESEARCH</span>
             </div>
             <div class="entry-main">
@@ -169,7 +200,7 @@
           <!-- PROJECT 04 -->
           <article class="project-entry">
             <div class="entry-sidebar">
-              <span class="entry-num">04</span>
+              <span class="entry-num">06</span>
               <span class="entry-tag">TEAM ML</span>
             </div>
             <div class="entry-main">
@@ -232,6 +263,11 @@
             <div class="strip-meta">TIMELINE</div>
           </div>
           <div class="timeline-compact">
+            <div class="timeline-block">
+              <div class="tl-meta-line"><span class="tl-role">INCOMING UNDERGRADUATE RESEARCHER</span><span class="tl-date">SPRING 2027</span></div>
+              <div class="tl-org">UNC CHAPEL HILL · DIPLOMACY LAB</div>
+              <p class="tl-text">Upcoming COMP 495 mentored research in geospatial AI and computer vision, partnered with the U.S. Department of State Diplomacy Lab.</p>
+            </div>
             
             <div class="timeline-block">
               <div class="tl-meta-line">
@@ -276,7 +312,7 @@
               I focus on the bridge between machine learning engineering and pragmatic software development. My projects center on demystifying complex AI primitives — whether visualizing token compression in large language models or streaming sub-second audio transcription.
             </p>
             <p>
-              I am actively seeking software engineering and ML internships where I can contribute to core products, ship fast, and build durable software.
+              I am graduating in May 2027 and actively seeking new graduate software engineering, applied AI and machine learning roles, as well as internships open to recent graduates.
             </p>
           </div>
         </div>
@@ -303,7 +339,8 @@
         <div class="footer-links">
           <a href="https://github.com/samnamlb" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
           <a href="https://linkedin.com/in/aleem-azimov" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a>
-          <a href="Resume_AleemAzimov_2026_Revised.pdf" download>DOWNLOAD RESUME ↓</a>
+          <a href="Aleem_Azimov_SWE_Resume.pdf" download>SWE RESUME ↓</a>
+          <a href="Aleem_Azimov_ML_Resume.pdf" download>ML RESUME ↓</a>
         </div>
         <div class="footer-copyright">
           © 2026 ALEEM AZIMOV
